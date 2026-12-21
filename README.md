@@ -18,7 +18,6 @@ site/                     ← the only thing published
   privacy.html
   terms.html
   post-template.html      copy, rename, fill in
-  workflow-for-musicians.html   first post, from post-template.html
   site.css                all styling, every page
   site.js                 all behaviour, every page
   fonts/                  Marcellus + Jost, woff2, SIL OFL
